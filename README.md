@@ -39,7 +39,6 @@ The dashboard breaks down penalty patterns to see if certain hospital characteri
 - Does ownership matter? (for-profit vs non-profit)
 - Does the location play a role? (rural vs urban)  
 - Does the bed count of a hospital have any effect?
-- Are some states just worse than others?
 
 ![Dashboard](assets/dashboard_screenshot.png)
 
