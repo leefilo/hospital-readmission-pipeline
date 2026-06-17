@@ -72,6 +72,7 @@ Access Airflow at http://localhost:8080 (admin/admin). Trigger the `hospital_pip
 
 **Run the dashboard:**
 ```bash
+pip install -r requirements.txt
 streamlit run dashboard/app.py
 ```
 
