@@ -14,17 +14,12 @@ Since 2012, CMS (Centers for Medicare & Medicaid Services) penalizes hospitals t
 
 ## Architecture
 
-```
-┌──────────────┐     ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
-│   CMS APIs   │────▶│    S3/Raw    │────▶│  S3/Staged   │────▶│   S3/Mart    │
-│  (4 sources) │     │  (Parquet)   │     │  (Parquet)   │     │  (Parquet)   │
-└──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘
-                                                                      │
-                                                                      ▼
-                                                               ┌──────────────┐
-                                                               │  Streamlit   │
-                                                               │  Dashboard   │
-                                                               └──────────────┘
+```mermaid
+flowchart LR
+    A[CMS APIs<br>4 sources] --> B[S3/Raw<br>Parquet]
+    B --> C[S3/Staged<br>Parquet]
+    C --> D[S3/Mart<br>Parquet]
+    D --> E[Streamlit<br>Dashboard]
 ```
 
 **Orchestrated by Apache Airflow:**
